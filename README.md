@@ -1,6 +1,3 @@
-Here is a complete, ready-to-paste `README.md` with cross-platform installation guides for Linux, Windows, and macOS.
-
-```markdown
 # Firefox Policies
 
 A custom `policies.json` configuration for hardening and customizing Mozilla Firefox across Linux, Windows, and macOS.
@@ -101,10 +98,4 @@ sudo defaults write /Library/Preferences/org.mozilla.firefox EnterprisePoliciesE
 * **Errors:** Displays any JSON formatting issues or invalid policy names.
 
 
-* **Policy Reference:** For a full list of supported options and syntax, see the [Mozilla Policy Templates repository](https://github.com/mozilla/policy-templates).
-
-```
-
-<FollowUp label="Want me to add a section documenting your specific policies if you paste your policies.json?" query="Here is my policies.json — update the README to document what each policy does."/>
-
-```
+* **Policy Reference:** For a full list of supported options and syntax, see the [https://firefox-admin-docs.mozilla.org/reference/policies/] (https://github.com/mozilla/policy-templates).
