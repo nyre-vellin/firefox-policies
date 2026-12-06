@@ -9,13 +9,13 @@ A custom `policies.json` configuration for hardening and customizing Mozilla Fir
    git clone [https://github.com/nyre-vellin/firefox-policies.git](https://github.com/nyre-vellin/firefox-policies.git)
    cd firefox-policies
 
-```
+
 
 2. Copy `policies.json` to the appropriate directory for your operating system (see below).
 3. Restart Firefox.
 4. Open `about:policies` in the address bar to verify your policies are active and free of syntax errors.
 
----
+
 
 ## Installation by OS
 
@@ -54,7 +54,7 @@ cp policies.json ~/.local/share/flatpak/extension/org.mozilla.firefox.systemconf
 
 
 
----
+
 
 ### Windows
 
