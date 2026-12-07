@@ -9,12 +9,9 @@ A custom `policies.json` configuration for hardening and customizing Mozilla Fir
    git clone [https://github.com/nyre-vellin/firefox-policies.git](https://github.com/nyre-vellin/firefox-policies.git)
    cd firefox-policies
 
-
-
 2. Copy `policies.json` to the appropriate directory for your operating system (see below).
 3. Restart Firefox.
 4. Open `about:policies` in the address bar to verify your policies are active and free of syntax errors.
-
 
 
 ## Installation by OS
@@ -52,10 +49,6 @@ cp policies.json ~/.local/share/flatpak/extension/org.mozilla.firefox.systemconf
 
 ```
 
-
-
-
-
 ### Windows
 
 1. Navigate to your Firefox installation directory (default: `C:\Program Files\Mozilla Firefox\`).
@@ -66,11 +59,7 @@ C:\Program Files\Mozilla Firefox\distribution\policies.json
 
 ```
 
-
-
 > **Note:** If Firefox is already managed via Windows Group Policy (GPO), `policies.json` will be ignored.
-
----
 
 ### macOS
 
@@ -84,12 +73,9 @@ sudo defaults write /Library/Preferences/org.mozilla.firefox EnterprisePoliciesE
 
 ```
 
-
 2. Convert or map the keys from `policies.json` into a `.plist` / `.mobileconfig` profile using [Mozilla's policy templates](https://github.com/mozilla/policy-templates) and install it at the device scope.
-
 *(If you still choose to test with `policies.json` directly, the path is `/Applications/Firefox.app/Contents/Resources/distribution/policies.json`.)*
 
----
 
 ## Verification & Troubleshooting
 
